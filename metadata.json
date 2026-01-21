@@ -1,0 +1,8 @@
+
+{
+  "name": "StageFlow AI",
+  "description": "Professional virtual staging for real estate agents. Transform empty or cluttered rooms into stunning, hyper-realistic living spaces with AI-powered interior design styles.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
